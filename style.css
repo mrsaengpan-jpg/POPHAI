@@ -1,0 +1,45 @@
+body {
+    margin: 0;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    height: 100vh;
+}
+
+.container {
+    text-align: center;
+}
+
+.hai-img {
+    width: 300px;
+    cursor: pointer;
+    transition: 0.1s;
+}
+
+.hai-img:active {
+    transform: scale(0.9);
+}
+
+.plus-one {
+    color: white;
+    position: absolute;
+    font-size: 40px;
+    font-weight: bold;
+
+    animation: floatUp 0.5s ease-out;
+}
+
+@keyframes floatUp {
+
+    form {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+    to {
+        opacity: 0;
+        transform: translateY(-80px);
+    }
+}
